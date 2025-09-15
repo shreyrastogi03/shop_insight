@@ -1,0 +1,375 @@
+{
+  "success": true,
+  "data": {
+    "products": [
+      {
+        "id": "gid://shopify/Product/1",
+        "title": "The Complete Snowboard",
+        "description": "A premium snowboard designed for all-mountain riding with excellent edge control and stability.",
+        "vendor": "Snowboard Co",
+        "productType": "Snowboard",
+        "availableForSale": true,
+        "totalInventory": 15,
+        "priceRange": {
+          "min": {
+            "amount": "299.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "299.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop",
+            "altText": "The Complete Snowboard"
+          }
+        ],
+        "tags": ["snowboard", "winter", "sports", "outdoor"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/1",
+            "title": "Default Title",
+            "price": "299.99",
+            "inventoryQuantity": 15
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/2",
+        "title": "Selling Plans Ski Wax",
+        "description": "High-performance ski wax for all snow conditions. Easy to apply and long-lasting.",
+        "vendor": "Ski Gear Pro",
+        "productType": "Ski Accessories",
+        "availableForSale": true,
+        "totalInventory": 50,
+        "priceRange": {
+          "min": {
+            "amount": "24.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "24.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551524164-6cf2ac5313f5?w=400&h=300&fit=crop",
+            "altText": "Ski Wax"
+          }
+        ],
+        "tags": ["ski", "wax", "maintenance", "winter"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/2",
+            "title": "Default Title",
+            "price": "24.99",
+            "inventoryQuantity": 50
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/3",
+        "title": "The Collection Snowboard: Oxygen",
+        "description": "Limited edition snowboard with unique oxygen-inspired graphics. Perfect for freestyle riding.",
+        "vendor": "Collection Boards",
+        "productType": "Snowboard",
+        "availableForSale": true,
+        "totalInventory": 8,
+        "priceRange": {
+          "min": {
+            "amount": "599.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "599.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop",
+            "altText": "The Collection Snowboard: Oxygen"
+          }
+        ],
+        "tags": ["snowboard", "limited", "freestyle", "collection"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/3",
+            "title": "Default Title",
+            "price": "599.99",
+            "inventoryQuantity": 8
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/4",
+        "title": "Gift Card",
+        "description": "Perfect gift for any snow sports enthusiast. Redeemable for any product in our store.",
+        "vendor": "Snow Sports Store",
+        "productType": "Gift Card",
+        "availableForSale": true,
+        "totalInventory": -1,
+        "priceRange": {
+          "min": {
+            "amount": "25.00",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "500.00",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=300&fit=crop",
+            "altText": "Gift Card"
+          }
+        ],
+        "tags": ["gift", "card", "voucher"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/4",
+            "title": "$25",
+            "price": "25.00",
+            "inventoryQuantity": -1
+          },
+          {
+            "id": "gid://shopify/ProductVariant/5",
+            "title": "$50",
+            "price": "50.00",
+            "inventoryQuantity": -1
+          },
+          {
+            "id": "gid://shopify/ProductVariant/6",
+            "title": "$100",
+            "price": "100.00",
+            "inventoryQuantity": -1
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/5",
+        "title": "The Hidden Snowboard",
+        "description": "Stealth design snowboard with matte finish. Great for backcountry adventures.",
+        "vendor": "Backcountry Boards",
+        "productType": "Snowboard",
+        "availableForSale": true,
+        "totalInventory": 12,
+        "priceRange": {
+          "min": {
+            "amount": "449.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "449.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop",
+            "altText": "The Hidden Snowboard"
+          }
+        ],
+        "tags": ["snowboard", "backcountry", "stealth", "adventure"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/7",
+            "title": "Default Title",
+            "price": "449.99",
+            "inventoryQuantity": 12
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/6",
+        "title": "The Multi-location Snowboard",
+        "description": "Versatile snowboard designed for multiple terrain types. Perfect for riders who love variety.",
+        "vendor": "Versatile Sports",
+        "productType": "Snowboard",
+        "availableForSale": true,
+        "totalInventory": 20,
+        "priceRange": {
+          "min": {
+            "amount": "199.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "199.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=300&fit=crop",
+            "altText": "The Multi-location Snowboard"
+          }
+        ],
+        "tags": ["snowboard", "versatile", "all-mountain", "beginner"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/8",
+            "title": "Default Title",
+            "price": "199.99",
+            "inventoryQuantity": 20
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/7",
+        "title": "Premium Ski Goggles",
+        "description": "High-quality ski goggles with anti-fog technology and UV protection.",
+        "vendor": "Ski Gear Pro",
+        "productType": "Ski Accessories",
+        "availableForSale": true,
+        "totalInventory": 30,
+        "priceRange": {
+          "min": {
+            "amount": "89.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "89.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551524164-6cf2ac5313f5?w=400&h=300&fit=crop",
+            "altText": "Premium Ski Goggles"
+          }
+        ],
+        "tags": ["goggles", "ski", "accessories", "protection"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/9",
+            "title": "Default Title",
+            "price": "89.99",
+            "inventoryQuantity": 30
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/8",
+        "title": "Winter Jacket Pro",
+        "description": "Insulated winter jacket perfect for cold weather activities. Waterproof and breathable.",
+        "vendor": "Outdoor Gear Co",
+        "productType": "Clothing",
+        "availableForSale": true,
+        "totalInventory": 25,
+        "priceRange": {
+          "min": {
+            "amount": "149.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "149.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?w=400&h=300&fit=crop",
+            "altText": "Winter Jacket Pro"
+          }
+        ],
+        "tags": ["jacket", "winter", "clothing", "waterproof"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/10",
+            "title": "Small",
+            "price": "149.99",
+            "inventoryQuantity": 5
+          },
+          {
+            "id": "gid://shopify/ProductVariant/11",
+            "title": "Medium",
+            "price": "149.99",
+            "inventoryQuantity": 10
+          },
+          {
+            "id": "gid://shopify/ProductVariant/12",
+            "title": "Large",
+            "price": "149.99",
+            "inventoryQuantity": 10
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/9",
+        "title": "Ski Boots Comfort",
+        "description": "Comfortable ski boots with heat-moldable liners for the perfect fit.",
+        "vendor": "Boot Specialists",
+        "productType": "Ski Accessories",
+        "availableForSale": false,
+        "totalInventory": 0,
+        "priceRange": {
+          "min": {
+            "amount": "299.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "299.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551524164-6cf2ac5313f5?w=400&h=300&fit=crop",
+            "altText": "Ski Boots Comfort"
+          }
+        ],
+        "tags": ["boots", "ski", "comfort", "heat-moldable"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/13",
+            "title": "Default Title",
+            "price": "299.99",
+            "inventoryQuantity": 0
+          }
+        ]
+      },
+      {
+        "id": "gid://shopify/Product/10",
+        "title": "Snowboard Bindings",
+        "description": "High-performance snowboard bindings with quick-release system and adjustable straps.",
+        "vendor": "Binding Masters",
+        "productType": "Snowboard Accessories",
+        "availableForSale": true,
+        "totalInventory": 18,
+        "priceRange": {
+          "min": {
+            "amount": "179.99",
+            "currencyCode": "USD"
+          },
+          "max": {
+            "amount": "179.99",
+            "currencyCode": "USD"
+          }
+        },
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1551524164-6cf2ac5313f5?w=400&h=300&fit=crop",
+            "altText": "Snowboard Bindings"
+          }
+        ],
+        "tags": ["bindings", "snowboard", "accessories", "performance"],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/14",
+            "title": "Default Title",
+            "price": "179.99",
+            "inventoryQuantity": 18
+          }
+        ]
+      }
+    ],
+    "pageInfo": {
+      "hasNextPage": false,
+      "hasPreviousPage": false
+    }
+  }
+}
